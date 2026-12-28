@@ -1,0 +1,6 @@
+__pycache__/
+thunks.h
+run32
+*.so
+*.iso
+*.xbe

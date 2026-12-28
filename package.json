@@ -1,0 +1,11 @@
+{
+  "name": "xbox-game-porting-skill",
+  "version": "1.0.0",
+  "description": "Claude Code skill: porting original Xbox games to Linux and Android by static recompilation, from seven games.",
+  "bin": { "xbox-game-porting-skill": "bin/install.js" },
+  "files": ["bin", "xbox-game-porting", "README.md", "LICENSE"],
+  "keywords": ["claude-code", "claude-skill", "xbox", "static-recompilation", "xboxrecomp", "nv2a", "vulkan", "android", "game-porting"],
+  "repository": { "type": "git", "url": "git+https://github.com/Noneawe/xbox-game-porting-skill.git" },
+  "license": "MIT",
+  "engines": { "node": ">=16.7" }
+}
